@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello!Kitty&lt;3</title>
+  <link rel="icon" type="image/png" href="./assets/hellokittyicon.png" sizes="32x32">
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Hello!Kitty&lt;3</h1>
+      <div class="shrink-close-retry-icons">
+        <img src="./assets/shrink.png" alt="Shrink Icon" class="shrink-icon" id="shrink-btn" />
+        <img src="./assets/close.png" alt="Close Icon" class="shrink-icon" id="close-btn" />
+      </div>
+    </header>
+
+    <div class="love-content"></div>
+
+    <div class="inner-container">
+      <div class="image-content"></div>
+
+      <!-- Main buttons -->
+      <button id="main-button">Grow!</button>
+      <button id="retry-button" style="display: none;">Retry</button>
+
+      <div class="final-message">Have a good day!</div>
+    </div>
+  </div>
+
+  <!-- 🪄 Restore button (hidden by default) -->
+  <!-- 🪄 Restore button -->
+<button id="restore-btn" style="display: none;">Restore</button>
+
+
+  <script src="helloKitty.js"></script>
+</body>
+</html>
